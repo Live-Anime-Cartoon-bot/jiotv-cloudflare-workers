@@ -1,0 +1,9 @@
+# Use a unique password with at least 14 characters. Set with `wrangler secret put` in production.
+ADMIN_PASSWORD=replace-with-a-long-random-admin-password
+# Generate with: openssl rand -base64 32 (32 random bytes, base64 encoded)
+JIO_ENCRYPTION_KEY=replace-with-base64-encoded-32-byte-key
+# Optional until saved through Admin > Shortlink API Settings
+# SHORTLINK_API_KEY=your-shrinkme-api-key
+
+# Local Wrangler HTTP only; never configure this in production.
+ALLOW_INSECURE_LOCAL=true

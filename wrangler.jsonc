@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jiotv-admin-security",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "directory": "./public", "binding": "ASSETS", "not_found_handling": "single-page-application" },
+  "d1_databases": [{ "binding": "DB", "database_name": "jiotv-admin-security", "database_id": "REPLACE_WITH_D1_DATABASE_ID", "migrations_dir": "migrations" }],
+  "triggers": { "crons": ["17 0 * * *"] },
+  "vars": { "PUBLIC_BASE_URL": "https://replace-with-your-domain.example", "SHORTLINK_API_URL": "https://shrinkme.io/api", "JIO_CHANNELS_URL": "https://mitthu786.github.io/tvepg/jiotv/jiodata.json", "ACCESS_TTL_SECONDS": "3600" }
+}
